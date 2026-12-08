@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>InfiniBurner Productions</title>
+<style>
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background-color: #75a2fd;
+    background-image:
+      radial-gradient(ellipse 75% 40% at 22% 14%, rgba(255, 255, 255, 0.85) 0%, rgba(255, 255, 255, 0) 70%),
+      radial-gradient(ellipse 65% 35% at 76% 12%, rgba(235, 244, 255, 0.78) 0%, rgba(235, 244, 255, 0) 68%),
+      radial-gradient(ellipse 85% 28% at 50% 24%, rgba(220, 234, 255, 0.72) 0%, rgba(220, 234, 255, 0) 72%),
+      linear-gradient(180deg, #6293f5 0%, #98bbfc 18%, #c9ddff 28%, #75a2fd 32%, #75a2fd 100%);
+    font-family: Tahoma, "Segoe UI", Arial, sans-serif;
+    padding: 16px;
+  }
+
+  .hero {
+    text-align: center;
+    padding: 28px 12px 34px 12px;
+  }
+
+  .hero h1 {
+    font-family: Tahoma, "Segoe UI", sans-serif;
+    font-size: 46px;
+    font-weight: 400;
+    color: #000000;
+    line-height: 1.15;
+  }
+
+  .panels-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 12px 0;
+  }
+
+  .left-col {
+    width: 260px;
+    vertical-align: top;
+  }
+
+  .right-col {
+    vertical-align: top;
+  }
+
+  .panel-frame {
+    background-color: rgba(173, 204, 255, 0.72);
+    padding: 9px;
+  }
+
+  .panel-inner {
+    background-color: #3b5998;
+    background-image: linear-gradient(45deg, #1e293b 0%, #7c9eef 100%);
+    padding: 18px 16px 20px 16px;
+    text-align: center;
+    color: #ffffff;
+  }
+
+  .brand-title {
+    font-family: "Montserrat", "Arial Black", Impact, sans-serif;
+    font-size: 27px;
+    font-weight: 800;
+    font-style: italic;
+    line-height: 1.1;
+    margin-bottom: 14px;
+  }
+
+  .rapid {
+    color: #ff5757;
+  }
+
+  .burner {
+    color: #ffbd59;
+  }
+
+  .card-desc {
+    font-family: Tahoma, "Segoe UI", sans-serif;
+    font-size: 18px;
+    line-height: 1.38;
+    color: #ffffff;
+    margin-bottom: 24px;
+  }
+
+  .card-meta {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 15px;
+    line-height: 1.35;
+    color: #ffffff;
+    margin-bottom: 10px;
+  }
+
+  .sub {
+    display: block;
+    font-size: 12.5px;
+    color: #ffffff;
+  }
+
+  .download-btn {
+    display: inline-block;
+    width: 88%;
+    max-width: 205px;
+    padding: 12px 10px;
+    background-color: #00bf63;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .download-btn:hover {
+    background-color: #00d16c;
+  }
+
+  .right-box {
+    background-color: #3b5998;
+    background-image: linear-gradient(45deg, #1e293b 0%, #7c9eef 100%);
+    padding: 118px 20px;
+    text-align: center;
+  }
+
+  .coming-soon {
+    font-family: Tahoma, "Segoe UI", sans-serif;
+    font-size: 48px;
+    font-weight: 400;
+    color: #ffffff;
+    line-height: 1.2;
+  }
+</style>
+</head>
+<body>
+  <div class="hero">
+    <h1>InfiniBurner Productions</h1>
+  </div>
+
+  <table class="panels-table" role="presentation">
+    <tr>
+      <td class="left-col">
+        <div class="panel-frame">
+          <div class="panel-inner">
+            <div class="brand-title">
+              <span class="rapid">Rapid</span><span class="burner">Burner</span>
+            </div>
+
+            <p class="card-desc">
+              Free bootable USB creation tool. Note that this application does not have Legacy BIOS (MBR) support yet.
+            </p>
+
+            <div class="card-meta">
+              23 MB Win 10
+              <span class="sub">GitHub Download Link</span>
+            </div>
+
+            <a
+              class="download-btn"
+              href="https://github.com/adithyaneels5-sudo/RapidBurner/releases/download/Tool/publish.zip"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Download
+            </a>
+          </div>
+        </div>
+      </td>
+
+      <td class="right-col">
+        <div class="panel-frame">
+          <div class="right-box">
+            <div class="coming-soon">More coming soon!</div>
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

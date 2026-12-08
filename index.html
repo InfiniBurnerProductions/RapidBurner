@@ -10,7 +10,7 @@
 
     <style>
 
-        /* Basic Settings */
+        /* GENERAL SETTINGS */
 
         * {
             box-sizing: border-box;
@@ -18,10 +18,12 @@
 
         body {
             margin: 0;
+            padding: 0;
             font-family: "Segoe UI", sans-serif;
         }
 
-        /* Background and Main Page */
+
+        /* MAIN PAGE AND BACKGROUND */
 
         .page {
             width: 100%;
@@ -31,14 +33,16 @@
             display: flex;
             flex-direction: column;
 
-            background-image: url("https://adithyaneel5-sudo.github.io/RapidBurner/background.jpg");
+            background-color: #759ce9;
+            background-image: url("./backround.jpg");
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
             background-attachment: fixed;
         }
 
-        /* Header */
+
+        /* HEADER */
 
         .header {
             height: 340px;
@@ -52,12 +56,13 @@
 
         .header h1 {
             font-size: 72px;
-            font-weight: normal;
+            font-weight: 400;
             color: black;
             margin: 0;
         }
 
-        /* Main Layout */
+
+        /* MAIN CONTENT */
 
         .content {
             flex: 1;
@@ -66,7 +71,8 @@
             min-height: 460px;
         }
 
-        /* Left Sidebar */
+
+        /* LEFT SIDEBAR */
 
         .sidebar {
             width: 300px;
@@ -83,7 +89,8 @@
             text-align: center;
         }
 
-        /* RapidBurner Logo */
+
+        /* RAPIDBURNER LOGO */
 
         .logo {
             font-size: 30px;
@@ -103,7 +110,8 @@
             margin: 5px 0 8px;
         }
 
-        /* Description */
+
+        /* DESCRIPTION */
 
         .description {
             font-size: 23px;
@@ -111,7 +119,8 @@
             margin: 0;
         }
 
-        /* Download Information */
+
+        /* DOWNLOAD INFORMATION */
 
         .download-info {
             margin-top: auto;
@@ -121,7 +130,8 @@
             line-height: 1.7;
         }
 
-        /* Download Button */
+
+        /* DOWNLOAD BUTTON */
 
         .download {
             display: block;
@@ -146,7 +156,8 @@
             background: #00a954;
         }
 
-        /* Right Panel */
+
+        /* RIGHT MAIN PANEL */
 
         .main-panel {
             flex: 1;
@@ -164,11 +175,12 @@
 
         .main-panel h2 {
             font-size: 68px;
-            font-weight: normal;
+            font-weight: 400;
             margin: 0;
         }
 
-        /* Smaller Screens */
+
+        /* RESPONSIVE DESIGN */
 
         @media (max-width: 650px) {
 
@@ -197,17 +209,22 @@
             .main-panel h2 {
                 font-size: 36px;
             }
+
         }
 
     </style>
 
 </head>
 
+
 <body>
+
+    <!-- MAIN PAGE -->
 
     <div class="page">
 
-        <!-- Website Header -->
+
+        <!-- HEADER -->
 
         <header class="header">
 
@@ -216,17 +233,24 @@
         </header>
 
 
-        <!-- Main Content -->
+        <!-- MAIN CONTENT -->
 
         <main class="content">
 
-            <!-- Left Sidebar -->
+
+            <!-- LEFT SIDEBAR -->
 
             <aside class="sidebar">
+
+
+                <!-- LOGO -->
 
                 <div class="logo">
                     RapidBurner
                 </div>
+
+
+                <!-- DESCRIPTION -->
 
                 <p class="description">
                     Free bootable USB
@@ -236,30 +260,38 @@
                     (MBR) support yet.
                 </p>
 
+
+                <!-- DOWNLOAD INFORMATION -->
+
                 <div class="download-info">
                     23 MB Win 10<br>
                     GitHub Download Link
                 </div>
 
-                <a class="download"
-                   href="https://github.com/adithyaneel5-sudo/RapidBurner/releases"
-                   target="_blank"
-                   rel="noopener noreferrer">
 
+                <!-- DOWNLOAD BUTTON -->
+
+                <a
+                    class="download"
+                    href="https://github.com/adithyaneel5-sudo/RapidBurner/releases"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
                     Download
-
                 </a>
+
 
             </aside>
 
 
-            <!-- Right Main Panel -->
+            <!-- RIGHT PANEL -->
 
             <section class="main-panel">
 
                 <h2>More coming soon!</h2>
 
             </section>
+
 
         </main>
 

@@ -1,204 +1,431 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>InfiniBurner Productions</title>
 
-<style>
-* {
-    box-sizing: border-box;
-}
+    <!-- Website Information -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-body {
-    margin: 0;
-    padding: 0;
-    font-family: Arial, Helvetica, sans-serif;
-    background: #759ce9;
-}
+    <title>RapidBurner | InfiniBurner Productions</title>
 
-.page {
-    width: 100%;
-    min-height: 100vh;
-    padding: 13px;
-    display: flex;
-    flex-direction: column;
-    background:
-        radial-gradient(ellipse at 15% 35%, #a5dfff 0%, transparent 35%),
-        radial-gradient(ellipse at 75% 15%, #8bbdff 0%, transparent 40%),
-        radial-gradient(ellipse at 50% 65%, #547dcc 0%, transparent 55%),
-        linear-gradient(135deg, #6c91e7, #b4dcff 45%, #6488dc);
-}
 
-/* Header */
+    <style>
 
-.header {
-    height: 40%;
-    min-height: 340px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-}
+        /* ================================= */
+        /* GENERAL SETTINGS                  */
+        /* ================================= */
 
-.header h1 {
-    font-size: clamp(32px, 5vw, 72px);
-    font-weight: 400;
-    color: black;
-    margin: 0;
-}
+        * {
+            box-sizing: border-box;
+        }
 
-/* Main content */
+        body {
+            margin: 0;
+            padding: 0;
 
-.content {
-    flex: 1;
-    display: flex;
-    gap: 10px;
-    min-height: 460px;
-}
+            font-family: "Segoe UI", sans-serif;
 
-/* Left sidebar */
+            background: #759ce9;
+        }
 
-.sidebar {
-    width: 20%;
-    min-width: 200px;
-    padding: 10px;
-    border: 7px solid #91b9ff;
-    background: rgba(30, 48, 75, 0.48);
-    color: white;
-    display: flex;
-    flex-direction: column;
-    text-align: center;
-}
 
-.logo {
-    font-size: 30px;
-    font-style: italic;
-    font-weight: bold;
-    background: linear-gradient(90deg, #ff5050, #ffcf61);
-    color: #ff6868;
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    margin: 5px 0 8px;
-}
+        /* ================================= */
+        /* MAIN PAGE                         */
+        /* ================================= */
 
-.description {
-    font-size: 23px;
-    line-height: 1.48;
-    margin: 0;
-}
+        .page {
 
-.download-info {
-    margin-top: auto;
-    font-family: monospace;
-    font-size: 15px;
-    line-height: 1.7;
-}
+            width: 100%;
+            min-height: 100vh;
 
-.download {
-    display: block;
-    width: 90%;
-    margin: 0 auto 10px;
-    padding: 15px 5px;
-    background: #00bf63;
-    color: white;
-    font-size: 20px;
-    font-weight: bold;
-    text-decoration: none;
-    transition: background 0.2s;
-}
+            padding: 13px;
 
-.download:hover {
-    background: #00a954;
-}
+            display: flex;
+            flex-direction: column;
 
-/* Right panel */
+            /* GitHub Repository Background */
 
-.main-panel {
-    flex: 1;
-    border: 7px solid #91b9ff;
-    background: rgba(30, 48, 75, 0.48);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    color: white;
-    text-align: center;
-}
+            background-image: url("./background.jpg");
 
-.main-panel h2 {
-    font-size: clamp(30px, 5vw, 68px);
-    font-weight: 400;
-    margin: 0;
-}
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
 
-/* Responsive layout */
+        }
 
-@media (max-width: 650px) {
-    .content {
-        flex-direction: column;
-    }
 
-    .sidebar {
-        width: 100%;
-        min-width: 0;
-        min-height: 400px;
-    }
+        /* ================================= */
+        /* HEADER                            */
+        /* ================================= */
 
-    .main-panel {
-        min-height: 350px;
-    }
+        .header {
 
-    .header {
-        min-height: 250px;
-    }
-}
-</style>
+            height: 340px;
+
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+            text-align: center;
+
+        }
+
+        .header h1 {
+
+            font-size: 72px;
+            font-weight: 400;
+
+            color: black;
+
+            margin: 0;
+
+        }
+
+
+        /* ================================= */
+        /* MAIN CONTENT                      */
+        /* ================================= */
+
+        .content {
+
+            flex: 1;
+
+            display: flex;
+
+            gap: 10px;
+
+            min-height: 460px;
+
+        }
+
+
+        /* ================================= */
+        /* LEFT SIDEBAR                      */
+        /* ================================= */
+
+        .sidebar {
+
+            width: 300px;
+            min-width: 200px;
+
+            padding: 10px;
+
+            border: 7px solid #91b9ff;
+
+            background: rgba(30, 48, 75, 0.48);
+
+            color: white;
+
+            display: flex;
+            flex-direction: column;
+
+            text-align: center;
+
+        }
+
+
+        /* ================================= */
+        /* RAPIDBURNER LOGO                  */
+        /* ================================= */
+
+        .logo {
+
+            font-size: 30px;
+
+            font-style: italic;
+            font-weight: bold;
+
+            background: linear-gradient(
+                90deg,
+                #ff5050,
+                #ffcf61
+            );
+
+            -webkit-background-clip: text;
+            background-clip: text;
+
+            -webkit-text-fill-color: transparent;
+
+            margin: 5px 0 8px;
+
+        }
+
+
+        /* ================================= */
+        /* DESCRIPTION                       */
+        /* ================================= */
+
+        .description {
+
+            font-size: 23px;
+
+            line-height: 1.48;
+
+            margin: 0;
+
+        }
+
+
+        /* ================================= */
+        /* DOWNLOAD INFORMATION             */
+        /* ================================= */
+
+        .download-info {
+
+            margin-top: auto;
+
+            font-family: Consolas, monospace;
+
+            font-size: 15px;
+
+            line-height: 1.7;
+
+        }
+
+
+        /* ================================= */
+        /* DOWNLOAD BUTTON                  */
+        /* ================================= */
+
+        .download {
+
+            display: block;
+
+            width: 90%;
+
+            margin: 0 auto 10px;
+
+            padding: 15px 5px;
+
+            background: #00bf63;
+
+            color: white;
+
+            font-family: "Segoe UI", sans-serif;
+
+            font-size: 20px;
+
+            font-weight: bold;
+
+            text-decoration: none;
+
+            transition: background 0.2s;
+
+        }
+
+        .download:hover {
+
+            background: #00a954;
+
+        }
+
+
+        /* ================================= */
+        /* RIGHT MAIN PANEL                 */
+        /* ================================= */
+
+        .main-panel {
+
+            flex: 1;
+
+            border: 7px solid #91b9ff;
+
+            background: rgba(30, 48, 75, 0.48);
+
+            display: flex;
+
+            justify-content: center;
+            align-items: center;
+
+            color: white;
+
+            text-align: center;
+
+        }
+
+        .main-panel h2 {
+
+            font-size: 68px;
+
+            font-weight: 400;
+
+            margin: 0;
+
+        }
+
+
+        /* ================================= */
+        /* RESPONSIVE DESIGN                 */
+        /* ================================= */
+
+        @media (max-width: 650px) {
+
+            .content {
+
+                flex-direction: column;
+
+            }
+
+            .sidebar {
+
+                width: 100%;
+
+                min-width: 0;
+
+                min-height: 400px;
+
+            }
+
+            .main-panel {
+
+                min-height: 350px;
+
+            }
+
+            .header {
+
+                min-height: 250px;
+
+                height: auto;
+
+            }
+
+            .header h1 {
+
+                font-size: 36px;
+
+            }
+
+            .main-panel h2 {
+
+                font-size: 36px;
+
+            }
+
+        }
+
+
+    </style>
+
 </head>
+
 
 <body>
 
-<div class="page">
 
-    <header class="header">
-        <h1>InfiniBurner Productions</h1>
-    </header>
+    <!-- ================================= -->
+    <!-- MAIN PAGE                         -->
+    <!-- ================================= -->
 
-    <main class="content">
+    <div class="page">
 
-        <aside class="sidebar">
 
-            <div class="logo">RapidBurner</div>
+        <!-- HEADER -->
 
-            <p class="description">
-                Free bootable USB
-                creation tool. Note that
-                this application does
-                not have Legacy BIOS
-                (MBR) support yet.
-            </p>
+        <header class="header">
 
-            <div class="download-info">
-                23 MB Win 10<br>
-                GitHub Download Link
-            </div>
+            <h1>
+                InfiniBurner Productions
+            </h1>
 
-            <a class="download"
-               href="https://github.com/"
-               target="_blank">
-                Download
-            </a>
+        </header>
 
-        </aside>
 
-        <section class="main-panel">
-            <h2>More coming soon!</h2>
-        </section>
 
-    </main>
+        <!-- MAIN CONTENT -->
 
-</div>
+        <main class="content">
+
+
+            <!-- LEFT SIDEBAR -->
+
+            <aside class="sidebar">
+
+
+                <!-- RAPIDBURNER LOGO -->
+
+                <div class="logo">
+
+                    RapidBurner
+
+                </div>
+
+
+
+                <!-- DESCRIPTION -->
+
+                <p class="description">
+
+                    Free bootable USB
+                    creation tool. Note that
+                    this application does
+                    not have Legacy BIOS
+                    (MBR) support yet.
+
+                </p>
+
+
+
+                <!-- DOWNLOAD INFORMATION -->
+
+                <div class="download-info">
+
+                    23 MB Win 10<br>
+
+                    GitHub Download Link
+
+                </div>
+
+
+
+                <!-- DOWNLOAD BUTTON -->
+
+                <a
+
+                    class="download"
+
+                    href="https://github.com/"
+
+                    target="_blank"
+
+                    rel="noopener noreferrer"
+
+                >
+
+                    Download
+
+                </a>
+
+
+            </aside>
+
+
+
+            <!-- RIGHT MAIN PANEL -->
+
+            <section class="main-panel">
+
+
+                <h2>
+
+                    More coming soon!
+
+                </h2>
+
+
+            </section>
+
+
+        </main>
+
+
+    </div>
+
 
 </body>
+
 </html>

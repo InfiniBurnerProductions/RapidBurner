@@ -1,227 +1,204 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>RapidBurner</title>
+<title>InfiniBurner Productions</title>
+
 <style>
-  * {
+* {
     box-sizing: border-box;
+}
+
+body {
     margin: 0;
     padding: 0;
-  }
+    font-family: Arial, Helvetica, sans-serif;
+    background: #759ce9;
+}
 
-  html, body {
+.page {
     width: 100%;
-    min-height: 100%;
-    background-color: #75a2fd;
-    background-image:
-      radial-gradient(ellipse 76% 36% at 24% 12%, rgba(255, 255, 255, 0.78) 0%, rgba(255, 255, 255, 0) 70%),
-      radial-gradient(ellipse 68% 34% at 74% 11%, rgba(235, 245, 255, 0.72) 0%, rgba(235, 245, 255, 0) 68%),
-      radial-gradient(ellipse 92% 24% at 50% 21%, rgba(214, 230, 255, 0.65) 0%, rgba(214, 230, 255, 0) 72%),
-      linear-gradient(180deg, #5d8ff5 0%, #8eb4fc 17%, #c4d9ff 26%, #75a2fd 31%, #75a2fd 100%);
-    font-family: Tahoma, "Segoe UI", Arial, sans-serif;
-    overflow-x: hidden;
-  }
-
-  .stage-wrap {
-    width: 100%;
-    display: flex;
-    justify-content: center;
-  }
-
-  .stage {
-    position: relative;
-    width: 1366px;
-    min-height: 768px;
-    flex-shrink: 0;
-    transform-origin: top center;
-  }
-
-  .hero-title {
-    position: absolute;
-    left: 604px;
-    top: 118px;
-    width: 720px;
-    font-family: Tahoma, "Segoe UI", sans-serif;
-    font-size: 54px;
-    font-weight: 400;
-    line-height: 1.15;
-    color: #000000;
-    text-align: center;
-    user-select: none;
-  }
-
-  .left-frame {
-    position: absolute;
-    left: 322.43px;
-    top: 14px;
-    width: 271.47px;
-    padding: 9px;
-    background-color: rgba(176, 206, 255, 0.68);
-  }
-
-  .left-panel {
-    width: 100%;
-    padding: 18px 15px 20px 15px;
-    background-color: #3b5998;
-    background-image: linear-gradient(45deg, #1e293b 0%, #7c9eef 100%);
+    min-height: 100vh;
+    padding: 13px;
     display: flex;
     flex-direction: column;
-    align-items: center;
-    text-align: center;
-    color: #ffffff;
-  }
+    background:
+        radial-gradient(ellipse at 15% 35%, #a5dfff 0%, transparent 35%),
+        radial-gradient(ellipse at 75% 15%, #8bbdff 0%, transparent 40%),
+        radial-gradient(ellipse at 50% 65%, #547dcc 0%, transparent 55%),
+        linear-gradient(135deg, #6c91e7, #b4dcff 45%, #6488dc);
+}
 
-  .brand-name {
-    width: 100%;
-    font-family: "Montserrat", "Arial Black", Impact, sans-serif;
-    font-size: 29.3333px;
-    font-weight: 800;
+/* Header */
+
+.header {
+    height: 40%;
+    min-height: 340px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: clamp(32px, 5vw, 72px);
+    font-weight: 400;
+    color: black;
+    margin: 0;
+}
+
+/* Main content */
+
+.content {
+    flex: 1;
+    display: flex;
+    gap: 10px;
+    min-height: 460px;
+}
+
+/* Left sidebar */
+
+.sidebar {
+    width: 20%;
+    min-width: 200px;
+    padding: 10px;
+    border: 7px solid #91b9ff;
+    background: rgba(30, 48, 75, 0.48);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.logo {
+    font-size: 30px;
     font-style: italic;
-    line-height: 1.12;
-    margin-bottom: 14px;
-  }
+    font-weight: bold;
+    background: linear-gradient(90deg, #ff5050, #ffcf61);
+    color: #ff6868;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin: 5px 0 8px;
+}
 
-  .brand-rapid {
-    color: #ff5757;
-  }
+.description {
+    font-size: 23px;
+    line-height: 1.48;
+    margin: 0;
+}
 
-  .brand-burner {
-    color: #ffbd59;
-  }
+.download-info {
+    margin-top: auto;
+    font-family: monospace;
+    font-size: 15px;
+    line-height: 1.7;
+}
 
-  .desc-text {
-    width: 100%;
-    font-family: Tahoma, "Segoe UI", sans-serif;
-    font-size: 18px;
-    font-weight: 400;
-    line-height: 1.3;
-    color: #ffffff;
-    margin-bottom: 20px;
-  }
-
-  .meta-block {
-    width: 100%;
-    color: #ffffff;
-    margin-bottom: 12px;
-  }
-
-  .meta-main {
-    font-family: Consolas, "Courier New", monospace;
-    font-size: 17.3333px;
-    line-height: 1.25;
-    color: #ffffff;
-  }
-
-  .meta-sub {
+.download {
     display: block;
-    font-family: Consolas, "Courier New", monospace;
-    font-size: 13.3334px;
-    line-height: 1.3;
-    color: #ffffff;
-  }
-
-  .download-btn {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 200.72px;
-    height: 50.14px;
-    background-color: #00bf63;
-    color: #ffffff;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 18.6667px;
-    font-weight: 700;
+    width: 90%;
+    margin: 0 auto 10px;
+    padding: 15px 5px;
+    background: #00bf63;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
     text-decoration: none;
-  }
+    transition: background 0.2s;
+}
 
-  .download-btn:hover {
-    background-color: #00d16d;
-  }
+.download:hover {
+    background: #00a954;
+}
 
-  .right-frame {
-    position: absolute;
-    left: 322.43px;
-    top: 296px;
-    width: 1020px;
-    height: 416px;
-    padding: 8px 10px 10px 9px;
-    background-color: rgba(176, 206, 255, 0.68);
-  }
+/* Right panel */
 
-  .right-panel {
-    width: 100%;
-    height: 100%;
-    background-color: #3b5998;
-    background-image: linear-gradient(45deg, #1e293b 0%, #7c9eef 100%);
+.main-panel {
+    flex: 1;
+    border: 7px solid #91b9ff;
+    background: rgba(30, 48, 75, 0.48);
     display: flex;
-    align-items: center;
     justify-content: center;
-    padding-left: 160px;
-  }
-
-  .coming-soon-text {
-    font-family: Tahoma, "Segoe UI", sans-serif;
-    font-size: 62px;
-    font-weight: 400;
-    line-height: 1.18;
-    color: #ffffff;
+    align-items: center;
+    color: white;
     text-align: center;
-  }
+}
+
+.main-panel h2 {
+    font-size: clamp(30px, 5vw, 68px);
+    font-weight: 400;
+    margin: 0;
+}
+
+/* Responsive layout */
+
+@media (max-width: 650px) {
+    .content {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-width: 0;
+        min-height: 400px;
+    }
+
+    .main-panel {
+        min-height: 350px;
+    }
+
+    .header {
+        min-height: 250px;
+    }
+}
 </style>
 </head>
+
 <body>
-  <div class="stage-wrap">
-    <div class="stage" id="stage">
-      <div class="left-frame">
-        <div class="left-panel">
-          <div class="brand-name">
-            <span class="brand-rapid">Rapid</span><span class="brand-burner">Burner</span>
-          </div>
 
-          <p class="desc-text">
-            Free bootable USB creation tool. Note that this application does not have Legacy BIOS (MBR) support yet.
-          </p>
+<div class="page">
 
-          <div class="meta-block">
-            <div class="meta-main">23 MB Win 10</div>
-            <span class="meta-sub">GitHub Download Link</span>
-          </div>
+    <header class="header">
+        <h1>InfiniBurner Productions</h1>
+    </header>
 
-          <a
-            class="download-btn"
-            href="https://github.com/adithyaneels5-sudo/RapidBurner/releases/download/Tool/publish.zip"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Download
-          </a>
-        </div>
-      </div>
+    <main class="content">
 
-      <div class="hero-title">InfiniBurner Productions</div>
+        <aside class="sidebar">
 
-      <div class="right-frame">
-        <div class="right-panel">
-          <div class="coming-soon-text">More coming soon!</div>
-        </div>
-      </div>
-    </div>
-  </div>
+            <div class="logo">RapidBurner</div>
 
-  <script>
-    (function () {
-      const stage = document.getElementById('stage');
-      function scaleStage() {
-        const vw = window.innerWidth;
-        const scale = vw < 1366 ? vw / 1366 : 1;
-        stage.style.transform = `scale(${scale})`;
-        stage.style.marginBottom = scale < 1 ? `${(768 * scale) - 768}px` : '0px';
-      }
-      scaleStage();
-      window.addEventListener('resize', scaleStage);
-    })();
-  </script>
+            <p class="description">
+                Free bootable USB
+                creation tool. Note that
+                this application does
+                not have Legacy BIOS
+                (MBR) support yet.
+            </p>
+
+            <div class="download-info">
+                23 MB Win 10<br>
+                GitHub Download Link
+            </div>
+
+            <a class="download"
+               href="https://github.com/"
+               target="_blank">
+                Download
+            </a>
+
+        </aside>
+
+        <section class="main-panel">
+            <h2>More coming soon!</h2>
+        </section>
+
+    </main>
+
+</div>
+
 </body>
 </html>

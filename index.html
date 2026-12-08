@@ -3,19 +3,14 @@
 <html lang="en">
 
 <head>
-
-    <!-- Website Information -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>RapidBurner | InfiniBurner Productions</title>
-
+    <title>InfiniBurner Productions</title>
 
     <style>
 
-        /* ================================= */
-        /* GENERAL SETTINGS                  */
-        /* ================================= */
+        /* Basic Settings */
 
         * {
             box-sizing: border-box;
@@ -23,121 +18,77 @@
 
         body {
             margin: 0;
-            padding: 0;
-
             font-family: "Segoe UI", sans-serif;
-
-            background: #759ce9;
         }
 
-
-        /* ================================= */
-        /* MAIN PAGE                         */
-        /* ================================= */
+        /* Background and Main Page */
 
         .page {
-
             width: 100%;
             min-height: 100vh;
-
             padding: 13px;
 
             display: flex;
             flex-direction: column;
 
-            /* GitHub Repository Background */
-
-            background-image: url("./background.jpg");
-
+            background-image: url("https://adithyaneel5-sudo.github.io/RapidBurner/background.jpg");
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
             background-attachment: fixed;
-
         }
 
-
-        /* ================================= */
-        /* HEADER                            */
-        /* ================================= */
+        /* Header */
 
         .header {
-
             height: 340px;
 
             display: flex;
-
-            align-items: center;
             justify-content: center;
+            align-items: center;
 
             text-align: center;
-
         }
 
         .header h1 {
-
             font-size: 72px;
-            font-weight: 400;
-
+            font-weight: normal;
             color: black;
-
             margin: 0;
-
         }
 
-
-        /* ================================= */
-        /* MAIN CONTENT                      */
-        /* ================================= */
+        /* Main Layout */
 
         .content {
-
             flex: 1;
-
             display: flex;
-
             gap: 10px;
-
             min-height: 460px;
-
         }
 
-
-        /* ================================= */
-        /* LEFT SIDEBAR                      */
-        /* ================================= */
+        /* Left Sidebar */
 
         .sidebar {
-
             width: 300px;
             min-width: 200px;
-
             padding: 10px;
 
             border: 7px solid #91b9ff;
-
             background: rgba(30, 48, 75, 0.48);
 
             color: white;
 
             display: flex;
             flex-direction: column;
-
             text-align: center;
-
         }
 
-
-        /* ================================= */
-        /* RAPIDBURNER LOGO                  */
-        /* ================================= */
+        /* RapidBurner Logo */
 
         .logo {
-
             font-size: 30px;
-
-            font-style: italic;
             font-weight: bold;
+            font-style: italic;
 
             background: linear-gradient(
                 90deg,
@@ -147,284 +98,172 @@
 
             -webkit-background-clip: text;
             background-clip: text;
-
             -webkit-text-fill-color: transparent;
 
             margin: 5px 0 8px;
-
         }
 
-
-        /* ================================= */
-        /* DESCRIPTION                       */
-        /* ================================= */
+        /* Description */
 
         .description {
-
             font-size: 23px;
-
             line-height: 1.48;
-
             margin: 0;
-
         }
 
-
-        /* ================================= */
-        /* DOWNLOAD INFORMATION             */
-        /* ================================= */
+        /* Download Information */
 
         .download-info {
-
             margin-top: auto;
 
             font-family: Consolas, monospace;
-
             font-size: 15px;
-
             line-height: 1.7;
-
         }
 
-
-        /* ================================= */
-        /* DOWNLOAD BUTTON                  */
-        /* ================================= */
+        /* Download Button */
 
         .download {
-
             display: block;
-
             width: 90%;
 
             margin: 0 auto 10px;
-
             padding: 15px 5px;
 
             background: #00bf63;
-
             color: white;
 
             font-family: "Segoe UI", sans-serif;
-
             font-size: 20px;
-
             font-weight: bold;
 
             text-decoration: none;
 
             transition: background 0.2s;
-
         }
 
         .download:hover {
-
             background: #00a954;
-
         }
 
-
-        /* ================================= */
-        /* RIGHT MAIN PANEL                 */
-        /* ================================= */
+        /* Right Panel */
 
         .main-panel {
-
             flex: 1;
 
             border: 7px solid #91b9ff;
-
             background: rgba(30, 48, 75, 0.48);
 
             display: flex;
-
             justify-content: center;
             align-items: center;
 
             color: white;
-
             text-align: center;
-
         }
 
         .main-panel h2 {
-
             font-size: 68px;
-
-            font-weight: 400;
-
+            font-weight: normal;
             margin: 0;
-
         }
 
-
-        /* ================================= */
-        /* RESPONSIVE DESIGN                 */
-        /* ================================= */
+        /* Smaller Screens */
 
         @media (max-width: 650px) {
 
             .content {
-
                 flex-direction: column;
-
             }
 
             .sidebar {
-
                 width: 100%;
-
                 min-width: 0;
-
                 min-height: 400px;
-
             }
 
             .main-panel {
-
                 min-height: 350px;
-
             }
 
             .header {
-
-                min-height: 250px;
-
-                height: auto;
-
+                height: 250px;
             }
 
             .header h1 {
-
                 font-size: 36px;
-
             }
 
             .main-panel h2 {
-
                 font-size: 36px;
-
             }
-
         }
-
 
     </style>
 
 </head>
 
-
 <body>
-
-
-    <!-- ================================= -->
-    <!-- MAIN PAGE                         -->
-    <!-- ================================= -->
 
     <div class="page">
 
-
-        <!-- HEADER -->
+        <!-- Website Header -->
 
         <header class="header">
 
-            <h1>
-                InfiniBurner Productions
-            </h1>
+            <h1>InfiniBurner Productions</h1>
 
         </header>
 
 
-
-        <!-- MAIN CONTENT -->
+        <!-- Main Content -->
 
         <main class="content">
 
-
-            <!-- LEFT SIDEBAR -->
+            <!-- Left Sidebar -->
 
             <aside class="sidebar">
 
-
-                <!-- RAPIDBURNER LOGO -->
-
                 <div class="logo">
-
                     RapidBurner
-
                 </div>
 
-
-
-                <!-- DESCRIPTION -->
-
                 <p class="description">
-
                     Free bootable USB
                     creation tool. Note that
                     this application does
                     not have Legacy BIOS
                     (MBR) support yet.
-
                 </p>
 
-
-
-                <!-- DOWNLOAD INFORMATION -->
-
                 <div class="download-info">
-
                     23 MB Win 10<br>
-
                     GitHub Download Link
-
                 </div>
 
-
-
-                <!-- DOWNLOAD BUTTON -->
-
-                <a
-
-                    class="download"
-
-                    href="https://github.com/"
-
-                    target="_blank"
-
-                    rel="noopener noreferrer"
-
-                >
+                <a class="download"
+                   href="https://github.com/adithyaneel5-sudo/RapidBurner/releases"
+                   target="_blank"
+                   rel="noopener noreferrer">
 
                     Download
 
                 </a>
 
-
             </aside>
 
 
-
-            <!-- RIGHT MAIN PANEL -->
+            <!-- Right Main Panel -->
 
             <section class="main-panel">
 
-
-                <h2>
-
-                    More coming soon!
-
-                </h2>
-
+                <h2>More coming soon!</h2>
 
             </section>
 
-
         </main>
 
-
     </div>
-
 
 </body>
 

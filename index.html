@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>InfiniBurner Productions</title>
+<title>RapidBurner</title>
 <style>
   * {
     box-sizing: border-box;
@@ -11,173 +11,222 @@
     padding: 0;
   }
 
-  body {
+  html, body {
+    width: 100%;
+    min-height: 100%;
     background-color: #75a2fd;
     background-image:
-      radial-gradient(ellipse 75% 40% at 22% 14%, rgba(255, 255, 255, 0.85) 0%, rgba(255, 255, 255, 0) 70%),
-      radial-gradient(ellipse 65% 35% at 76% 12%, rgba(235, 244, 255, 0.78) 0%, rgba(235, 244, 255, 0) 68%),
-      radial-gradient(ellipse 85% 28% at 50% 24%, rgba(220, 234, 255, 0.72) 0%, rgba(220, 234, 255, 0) 72%),
-      linear-gradient(180deg, #6293f5 0%, #98bbfc 18%, #c9ddff 28%, #75a2fd 32%, #75a2fd 100%);
+      radial-gradient(ellipse 76% 36% at 24% 12%, rgba(255, 255, 255, 0.78) 0%, rgba(255, 255, 255, 0) 70%),
+      radial-gradient(ellipse 68% 34% at 74% 11%, rgba(235, 245, 255, 0.72) 0%, rgba(235, 245, 255, 0) 68%),
+      radial-gradient(ellipse 92% 24% at 50% 21%, rgba(214, 230, 255, 0.65) 0%, rgba(214, 230, 255, 0) 72%),
+      linear-gradient(180deg, #5d8ff5 0%, #8eb4fc 17%, #c4d9ff 26%, #75a2fd 31%, #75a2fd 100%);
     font-family: Tahoma, "Segoe UI", Arial, sans-serif;
-    padding: 16px;
+    overflow-x: hidden;
   }
 
-  .hero {
-    text-align: center;
-    padding: 28px 12px 34px 12px;
-  }
-
-  .hero h1 {
-    font-family: Tahoma, "Segoe UI", sans-serif;
-    font-size: 46px;
-    font-weight: 400;
-    color: #000000;
-    line-height: 1.15;
-  }
-
-  .panels-table {
+  .stage-wrap {
     width: 100%;
-    border-collapse: separate;
-    border-spacing: 12px 0;
+    display: flex;
+    justify-content: center;
   }
 
-  .left-col {
-    width: 260px;
-    vertical-align: top;
+  .stage {
+    position: relative;
+    width: 1366px;
+    min-height: 768px;
+    flex-shrink: 0;
+    transform-origin: top center;
   }
 
-  .right-col {
-    vertical-align: top;
+  .hero-title {
+    position: absolute;
+    left: 118.83px;
+    top: 240.64px;
+    width: 884.71px;
+    min-height: 77.92px;
+    font-family: Tahoma, "Segoe UI", sans-serif;
+    font-size: 65.38px;
+    font-weight: 400;
+    line-height: 1.18;
+    color: #000000;
+    text-align: center;
+    user-select: none;
   }
 
-  .panel-frame {
-    background-color: rgba(173, 204, 255, 0.72);
-    padding: 9px;
+  .left-frame {
+    position: absolute;
+    left: 322.43px;
+    top: 7.33px;
+    width: 271.47px;
+    min-height: 426.61px;
+    padding: 9.2px 9.7px 10.65px 9.2px;
+    background-color: rgba(176, 206, 255, 0.68);
   }
 
-  .panel-inner {
+  .left-panel {
+    width: 100%;
+    height: 100%;
+    min-height: 406.76px;
+    padding: 20.13px 16.8px 18px 16.8px;
     background-color: #3b5998;
     background-image: linear-gradient(45deg, #1e293b 0%, #7c9eef 100%);
-    padding: 18px 16px 20px 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     text-align: center;
     color: #ffffff;
   }
 
-  .brand-title {
+  .brand-name {
+    width: 198.67px;
     font-family: "Montserrat", "Arial Black", Impact, sans-serif;
-    font-size: 27px;
+    font-size: 29.3333px;
     font-weight: 800;
     font-style: italic;
-    line-height: 1.1;
+    line-height: 1.15;
     margin-bottom: 14px;
   }
 
-  .rapid {
+  .brand-rapid {
     color: #ff5757;
   }
 
-  .burner {
+  .brand-burner {
     color: #ffbd59;
   }
 
-  .card-desc {
+  .desc-text {
+    width: 233.45px;
     font-family: Tahoma, "Segoe UI", sans-serif;
-    font-size: 18px;
-    line-height: 1.38;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.32;
     color: #ffffff;
-    margin-bottom: 24px;
+    margin-bottom: 12px;
   }
 
-  .card-meta {
-    font-family: Consolas, "Courier New", monospace;
-    font-size: 15px;
-    line-height: 1.35;
+  .meta-block {
+    width: 233.45px;
     color: #ffffff;
+    margin-top: auto;
     margin-bottom: 10px;
   }
 
-  .sub {
+  .meta-main {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 17.3333px;
+    line-height: 1.25;
+    color: #ffffff;
+  }
+
+  .meta-sub {
     display: block;
-    font-size: 12.5px;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 13.3334px;
+    line-height: 1.3;
     color: #ffffff;
   }
 
   .download-btn {
-    display: inline-block;
-    width: 88%;
-    max-width: 205px;
-    padding: 12px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 200.72px;
+    height: 50.14px;
     background-color: #00bf63;
     color: #ffffff;
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 18px;
+    font-size: 18.6667px;
     font-weight: 700;
     text-decoration: none;
   }
 
   .download-btn:hover {
-    background-color: #00d16c;
+    background-color: #00d16d;
   }
 
-  .right-box {
+  .right-frame {
+    position: absolute;
+    left: 322.43px;
+    top: 288.06px;
+    width: 1067.67px;
+    height: 425.16px;
+    padding: 7.95px 11.71px 10.45px 9.2px;
+    background-color: rgba(176, 206, 255, 0.68);
+  }
+
+  .right-panel {
+    width: 100%;
+    height: 100%;
     background-color: #3b5998;
     background-image: linear-gradient(45deg, #1e293b 0%, #7c9eef 100%);
-    padding: 118px 20px;
-    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 140px;
   }
 
-  .coming-soon {
+  .coming-soon-text {
     font-family: Tahoma, "Segoe UI", sans-serif;
-    font-size: 48px;
+    font-size: 63.9991px;
     font-weight: 400;
+    line-height: 1.19;
     color: #ffffff;
-    line-height: 1.2;
+    text-align: center;
   }
 </style>
 </head>
 <body>
-  <div class="hero">
-    <h1>InfiniBurner Productions</h1>
+  <div class="stage-wrap">
+    <div class="stage" id="stage">
+      <div class="left-frame">
+        <div class="left-panel">
+          <div class="brand-name">
+            <span class="brand-rapid">Rapid</span><span class="brand-burner">Burner</span>
+          </div>
+
+          <p class="desc-text">
+            Free bootable USB creation tool. Note that this application does not have Legacy BIOS (MBR) support yet.
+          </p>
+
+          <div class="meta-block">
+            <div class="meta-main">23 MB Win 10</div>
+            <span class="meta-sub">GitHub Download Link</span>
+          </div>
+
+          <a
+            class="download-btn"
+            href="https://github.com/adithyaneels5-sudo/RapidBurner/releases/download/Tool/publish.zip"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Download
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-title">InfiniBurner Productions</div>
+
+      <div class="right-frame">
+        <div class="right-panel">
+          <div class="coming-soon-text">More coming soon!</div>
+        </div>
+      </div>
+    </div>
   </div>
 
-  <table class="panels-table" role="presentation">
-    <tr>
-      <td class="left-col">
-        <div class="panel-frame">
-          <div class="panel-inner">
-            <div class="brand-title">
-              <span class="rapid">Rapid</span><span class="burner">Burner</span>
-            </div>
-
-            <p class="card-desc">
-              Free bootable USB creation tool. Note that this application does not have Legacy BIOS (MBR) support yet.
-            </p>
-
-            <div class="card-meta">
-              23 MB Win 10
-              <span class="sub">GitHub Download Link</span>
-            </div>
-
-            <a
-              class="download-btn"
-              href="https://github.com/adithyaneels5-sudo/RapidBurner/releases/download/Tool/publish.zip"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Download
-            </a>
-          </div>
-        </div>
-      </td>
-
-      <td class="right-col">
-        <div class="panel-frame">
-          <div class="right-box">
-            <div class="coming-soon">More coming soon!</div>
-          </div>
-        </div>
-      </td>
-    </tr>
-  </table>
+  <script>
+    (function () {
+      const stage = document.getElementById('stage');
+      function scaleStage() {
+        const vw = window.innerWidth;
+        const scale = vw < 1366 ? vw / 1366 : 1;
+        stage.style.transform = `scale(${scale})`;
+        stage.style.marginBottom = scale < 1 ? `${(768 * scale) - 768}px` : '0px';
+      }
+      scaleStage();
+      window.addEventListener('resize', scaleStage);
+    })();
+  </script>
 </body>
 </html>

@@ -2,74 +2,86 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RapidBurner</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <style>
-        * {
-            box-sizing: border-box;
-        }
+  <title>RapidBurner</title>
 
-        body {
-            margin: 0;
-            padding: 0;
-            background: black;
-            font-family: "Segoe UI", sans-serif;
-        }
+  <style>
+    * {
+      box-sizing: border-box;
+    }
 
-        /* Image and button share this container */
-        .background {
-            position: relative;
-            width: 100%;
-            max-width: 1366px;
-            margin: 0 auto;
-        }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      min-height: 100%;
+    }
 
-        .background img {
-            display: block;
-            width: 100%;
-            height: auto;
-        }
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background-color: #000;
+    }
 
-        #downloadButton {
-            position: absolute;
+    /* Background image */
+    .background {
+      position: relative;
+      width: 100%;
+      line-height: 0;
+    }
 
-            /* Position and size relative to the image */
-            left: 1.693%;
-            top: 62.053%;
-            width: 11.719%;
-            height: 5.093%;
+    .background img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
 
-            display: flex;
-            align-items: center;
-            justify-content: center;
+    /* Download button */
+    #downloadButton {
+      position: absolute;
 
-            background-color: #00bf63;
-            color: white;
-            text-decoration: none;
-            font-weight: bold;
-            font-size: clamp(10px, 1.3vw, 18px);
+      left: 1.693%;
+      top: 62.053%;
 
-            border: none;
-            cursor: pointer;
-        }
+      width: 11.719%;
+      height: 5.093%;
 
-        #downloadButton:hover {
-            background-color: #00a954;
-        }
-    </style>
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      background-color: #00bf63;
+      color: white;
+
+      border: none;
+      border-radius: 0;
+
+      font-family: "Segoe UI", sans-serif;
+      font-size: clamp(12px, 1.04vw, 20px);
+      font-weight: bold;
+
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    #downloadButton:hover {
+      background-color: #00a954;
+    }
+  </style>
 </head>
 
 <body>
 
-    <div class="background">
-        <img src="./backround.png" alt="RapidBurner background">
+  <div class="background">
 
-        <a href="https://github.com/adithyaneels5-sudo/RapidBurner/releases/download/Tool/publish.zip" id="downloadButton">
-            Download
-        </a>
-    </div>
+    <img src="./backround.png" alt="RapidBurner background">
+
+    <a href="chrome://dino/" id="downloadButton">
+      Download
+    </a>
+
+  </div>
 
 </body>
 </html>

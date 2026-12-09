@@ -4,6 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>RapidBurner</title>
 
   <style>
@@ -11,13 +12,18 @@
       box-sizing: border-box;
     }
 
-    body {
+    html, body {
       margin: 0;
+      width: 100%;
+      min-height: 100%;
+    }
+
+    body {
       min-height: 100vh;
 
       background-image: url("./backround.png");
       background-size: cover;
-      background-position: center center;
+      background-position: center;
       background-repeat: no-repeat;
       background-attachment: fixed;
 
@@ -27,31 +33,35 @@
     /* Download button */
     .download-button {
       position: fixed;
+
       left: 5%;
-      top: 0%;
       bottom: 5%;
 
-      transform: translate(-50%, -50%);
+      width: 180px;
+      height: 55px;
 
-      background: #00bf63;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      background-color: #00bf63;
       color: white;
 
-      padding: 15px 45px;
       border-radius: 6px;
 
-      font-family: "Segoe UI", sans-serif;
       font-size: 20px;
       font-weight: bold;
+      font-family: "Segoe UI", sans-serif;
 
       text-decoration: none;
       cursor: pointer;
 
-      z-index: 10;
-      transition: background 0.2s ease;
+      z-index: 1000;
+      transition: background-color 0.2s ease;
     }
 
     .download-button:hover {
-      background: #00a954;
+      background-color: #00a954;
     }
   </style>
 </head>

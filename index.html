@@ -2,90 +2,74 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>RapidBurner</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RapidBurner</title>
 
-  <style>
-    body {
-      margin: 0;
-      min-height: 100vh;
+    <style>
+        * {
+            box-sizing: border-box;
+        }
 
-      background-image: url("./backround.png");
-      background-size: cover;
-      background-position: center;
-      background-repeat: no-repeat;
-      background-attachment: fixed;
-    }
+        body {
+            margin: 0;
+            padding: 0;
+            background: black;
+            font-family: "Segoe UI", sans-serif;
+        }
 
-    #downloadButton {
-      position: absolute;
-      left: 30px;
-      top: 400px;
+        /* Image and button share this container */
+        .background {
+            position: relative;
+            width: 100%;
+            max-width: 1366px;
+            margin: 0 auto;
+        }
 
-      width: 225px;
-      height: 55px;
+        .background img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
 
-      background-color: #00bf63;
-      color: white;
+        #downloadButton {
+            position: absolute;
 
-      border: none;
-      font-family: "Segoe UI", sans-serif;
-      font-size: 20px;
-      font-weight: bold;
+            /* Position and size relative to the image */
+            left: 1.693%;
+            top: 62.053%;
+            width: 11.719%;
+            height: 5.093%;
 
-      cursor: grab;
-      user-select: none;
-      touch-action: none;
-    }
+            display: flex;
+            align-items: center;
+            justify-content: center;
 
-    #downloadButton:active {
-      cursor: grabbing;
-    }
-  </style>
+            background-color: #00bf63;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: clamp(10px, 1.3vw, 18px);
+
+            border: none;
+            cursor: pointer;
+        }
+
+        #downloadButton:hover {
+            background-color: #00a954;
+        }
+    </style>
 </head>
 
 <body>
 
-  <a href="chrome://dino/" id="downloadButton"
-     style="display: flex; align-items: center; justify-content: center; text-decoration: none;">
-    Download
-  </a>
+    <div class="background">
+        <img src="./backround.png" alt="RapidBurner background">
 
-  <script>
-    const button = document.getElementById("downloadButton");
-
-    let dragging = false;
-    let offsetX = 0;
-    let offsetY = 0;
-
-    button.addEventListener("pointerdown", function(event) {
-      dragging = true;
-
-      const rect = button.getBoundingClientRect();
-
-      offsetX = event.clientX - rect.left;
-      offsetY = event.clientY - rect.top;
-
-      button.setPointerCapture(event.pointerId);
-      event.preventDefault();
-    });
-
-    button.addEventListener("pointermove", function(event) {
-      if (!dragging) return;
-
-      button.style.left = (event.clientX - offsetX + window.scrollX) + "px";
-      button.style.top = (event.clientY - offsetY + window.scrollY) + "px";
-    });
-
-    button.addEventListener("pointerup", function() {
-      dragging = false;
-    });
-
-    button.addEventListener("pointercancel", function() {
-      dragging = false;
-    });
-  </script>
+        <a href="https://github.com/adithyaneels5-sudo/RapidBurner/releases/download/Tool/publish.zip" id="downloadButton">
+            Download
+        </a>
+    </div>
 
 </body>
 </html>

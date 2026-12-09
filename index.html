@@ -4,7 +4,6 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
   <title>RapidBurner</title>
 
   <style>
@@ -12,66 +11,271 @@
       box-sizing: border-box;
     }
 
-    html, body {
+    body {
       margin: 0;
-      width: 100%;
-      min-height: 100%;
+      font-family: "Segoe UI", sans-serif;
     }
 
-    body {
+    .page {
       min-height: 100vh;
-
+      padding: 13px;
       background-image: url("./backround.png");
       background-size: cover;
       background-position: center;
       background-repeat: no-repeat;
       background-attachment: fixed;
-
-      font-family: "Segoe UI", sans-serif;
     }
 
-    /* Download button */
+    header {
+      height: 340px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    h1 {
+      font-size: 72px;
+      font-weight: 400;
+      color: black;
+      text-align: center;
+    }
+
+    .content {
+      display: flex;
+      gap: 10px;
+      min-height: 460px;
+    }
+
+    .sidebar {
+      position: relative;
+      width: 300px;
+      min-width: 300px;
+      min-height: 460px;
+      padding: 10px;
+      border: 7px solid #91b9ff;
+      background: rgba(30, 48, 75, 0.48);
+      color: white;
+      text-align: center;
+    }
+
+    .logo {
+      font-size: 30px;
+      font-weight: bold;
+      font-style: italic;
+      background: linear-gradient(to right, #ff5050, #ffcf61);
+      background-clip: text;
+      color: transparent;
+    }
+
+    .description {
+      font-size: 23px;
+      line-height: 1.48;
+    }
+
+    .download-info {
+      position: absolute;
+      bottom: 78px;
+      left: 0;
+      width: 100%;
+      font-family: Consolas, monospace;
+      font-size: 15px;
+      line-height: 1.7;
+    }
+
+    /* DRAGGABLE DOWNLOAD BUTTON */
     .download-button {
-    position: fixed;
-left: 3%;
-  bottom: 4%;
-    width: 225px;
+      position: absolute;
+
+      left: 28px;
+      top: 380px;
+
+      width: 225px;
       height: 55px;
-      
-
-
 
       display: flex;
       align-items: center;
       justify-content: center;
 
-      background-color: #00bf63;
+      background: #00bf63;
       color: white;
+      border: none;
+      border-radius: 0;
 
-      border-radius: 0px;
-
-      font-size: 20px;
+      font-size: 16px;
       font-weight: bold;
-      font-family: "Segoe UI", sans-serif;
-
-      text-decoration: none;
-      cursor: pointer;
-
-      z-index: 1000;
-      transition: background-color 0.2s ease;
+      cursor: grab;
+      user-select: none;
+      touch-action: none;
+      z-index: 10;
     }
 
-    .download-button:hover {
-      background-color: #00a954;
+    .download-button:active {
+      cursor: grabbing;
+    }
+
+    .main-panel {
+      flex: 1;
+      border: 7px solid #91b9ff;
+      background: rgba(30, 48, 75, 0.48);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .main-panel h2 {
+      font-size: 68px;
+      font-weight: 400;
+      text-align: center;
+    }
+
+    /* Coordinate display */
+    #coordinates {
+      position: fixed;
+      right: 10px;
+      bottom: 10px;
+      background: #222;
+      color: white;
+      padding: 10px;
+      border-radius: 5px;
+      font-family: Consolas, monospace;
+      font-size: 13px;
+      z-index: 100;
+    }
+
+    @media (max-width: 650px) {
+      .content {
+        flex-direction: column;
+      }
+
+      .sidebar {
+        width: 100%;
+        min-height: 460px;
+      }
+
+      .main-panel {
+        min-height: 350px;
+      }
+
+      header {
+        height: 250px;
+      }
+
+      h1 {
+        font-size: 36px;
+      }
+
+      .main-panel h2 {
+        font-size: 36px;
+      }
     }
   </style>
 </head>
 
 <body>
 
-  <a href="https://github.com/adithyaneels5-sudo/RapidBurner/releases/download/Tool/publish.zip" class="download-button">
-    Download
-  </a>
+<div class="page">
+
+  <header>
+    <h1>InfiniBurner Productions</h1>
+  </header>
+
+  <main class="content">
+
+    <aside class="sidebar">
+
+      <div class="logo">RapidBurner</div>
+
+      <p class="description">
+        Free bootable USB creation tool. Note that this application does not have Legacy BIOS (MBR) support yet.
+      </p>
+
+      <div class="download-info">
+        23 MB Win 10<br>
+        GitHub Download Link
+      </div>
+
+      <a href="chrome://dino/" class="download-button" id="downloadButton">
+        Download
+      </a>
+
+    </aside>
+
+    <section class="main-panel">
+      <h2>More coming soon!</h2>
+    </section>
+
+  </main>
+
+</div>
+
+<div id="coordinates">Button: loading...</div>
+
+<script>
+  const button = document.getElementById("downloadButton");
+  const sidebar = document.querySelector(".sidebar");
+  const coordinates = document.getElementById("coordinates");
+
+  let dragging = false;
+  let offsetX = 0;
+  let offsetY = 0;
+
+  function updateCoordinates() {
+    coordinates.textContent =
+      "LEFT: " + Math.round(button.offsetLeft) +
+      "px | TOP: " + Math.round(button.offsetTop) + "px";
+  }
+
+  button.addEventListener("pointerdown", function(event) {
+    dragging = true;
+
+    const rect = button.getBoundingClientRect();
+
+    offsetX = event.clientX - rect.left;
+    offsetY = event.clientY - rect.top;
+
+    button.setPointerCapture(event.pointerId);
+    event.preventDefault();
+  });
+
+  button.addEventListener("pointermove", function(event) {
+    if (!dragging) return;
+
+    const sidebarRect = sidebar.getBoundingClientRect();
+
+    let newLeft =
+      event.clientX - sidebarRect.left - offsetX;
+
+    let newTop =
+      event.clientY - sidebarRect.top - offsetY;
+
+    newLeft = Math.max(0, Math.min(
+      newLeft,
+      sidebar.clientWidth - button.offsetWidth
+    ));
+
+    newTop = Math.max(0, Math.min(
+      newTop,
+      sidebar.clientHeight - button.offsetHeight
+    ));
+
+    button.style.left = newLeft + "px";
+    button.style.top = newTop + "px";
+
+    updateCoordinates();
+  });
+
+  button.addEventListener("pointerup", function() {
+    dragging = false;
+    updateCoordinates();
+  });
+
+  button.addEventListener("pointercancel", function() {
+    dragging = false;
+  });
+
+  updateCoordinates();
+</script>
 
 </body>
 </html>

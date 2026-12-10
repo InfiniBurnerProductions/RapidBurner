@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <meta name="theme-color" content="#75a2fd">
   <title>RapidBurner</title>
 
   <style>
@@ -12,7 +12,8 @@
       box-sizing: border-box;
     }
 
-    html, body {
+    html,
+    body {
       margin: 0;
       padding: 0;
       width: 100%;
@@ -20,68 +21,64 @@
     }
 
     body {
+      background: #75a2fd;
       font-family: "Segoe UI", sans-serif;
-      background-color: #000;
     }
 
-    /* Background image */
-    .background {
+    .page {
       position: relative;
       width: 100%;
+      margin: 0 auto;
       line-height: 0;
     }
 
-    .background img {
+    .page-image {
       display: block;
       width: 100%;
       height: auto;
     }
 
-    /* Download button */
+    /* Transparent click target over the green Download area. */
     #downloadButton {
       position: absolute;
-
-      left: 1.693%;
-      top: 62.053%;
-
-      width: 11.719%;
-      height: 5.093%;
-
-      display: flex;
-      align-items: center;
-      justify-content: center;
-
-      background-color: #00bf63;
-      color: white;
-
-      border: none;
-      border-radius: 0;
-
-      font-family: "Segoe UI", sans-serif;
-      font-size: clamp(12px, 1.04vw, 20px);
-      font-weight: bold;
-
+      left: 3.1266%;
+      top: 87.282%;
+      width: 14.6939%;
+      height: 6.5283%;
+      display: block;
+      padding: 0;
+      margin: 0;
+      border: 0;
+      background: transparent;
       text-decoration: none;
       cursor: pointer;
+      z-index: 1;
     }
 
-    #downloadButton:hover {
-      background-color: #00a954;
+    #downloadButton:focus-visible {
+      outline: 3px solid white;
+      outline-offset: 2px;
     }
   </style>
 </head>
 
 <body>
+  <main class="page">
 
-  <div class="background">
+    <img
+      class="page-image"
+      src="./backround.png"
+      alt="RapidBurner — InfiniBurner Productions"
+    >
 
-    <img src="./backround.png" alt="RapidBurner background">
+    <a
+      id="downloadButton"
+      href="./publish.zip"
+      download
+      aria-label="Download RapidBurner"
+      title="Download RapidBurner"
+    ></a>
 
-    <a href="chrome://dino/" id="downloadButton">
-      Download
-    </a>
-
-  </div>
-
+  </main>
 </body>
 </html>

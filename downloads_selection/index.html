@@ -1,178 +1,167 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Copy of RapidBurner</title>
-  <style>
-    * { box-sizing: border-box; }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RapidBurner Downloads</title>
 
-    body {
-      margin: 0;
-      min-height: 100vh;
-      background-color: #75a2fd;
-      font-family: Tahoma, "Segoe UI", sans-serif;
-      color: #ffffff;
-    }
+    <style>
+        * {
+            box-sizing: border-box;
+        }
 
-    .page {
-      max-width: 1366px;
-      margin: 0 auto;
-      padding: 8px 20px 60px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 20px;
-    }
+        body {
+            margin: 0;
+            padding: 8px 20px 60px;
+            min-height: 100vh;
 
-    .card {
-      position: relative;
-      width: 100%;
-      max-width: 710px;
-      min-height: 360px;
-      border-radius: 10px;
-      overflow: hidden;
-      background:
-        linear-gradient(45deg, rgba(30, 41, 59, 0.85) 0%, rgba(124, 158, 239, 0.82) 39.5%, rgba(124, 158, 239, 0.82) 100%),
-        url("../background.png") center / cover no-repeat;
-      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
-      padding: 24px 32px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
+            font-family: Tahoma, sans-serif;
 
-    .top-row {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 20px;
-    }
+            background:
+                linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+                url("./backround.png") center / cover fixed no-repeat;
+        }
 
-    .card-title {
-      margin: 0 0 10px;
-      font-family: Montserrat, Arial, sans-serif;
-      font-weight: 700;
-      font-style: italic;
-      font-size: 29.4px;
-      line-height: 1.2;
-      color: #ffffff;
-      text-align: center;
-    }
+        .container {
+            max-width: 1366px;
+            margin: auto;
+        }
 
-    .card-body {
-      margin: 0;
-      font-family: Tahoma, "Segoe UI", sans-serif;
-      font-size: 20px;
-      line-height: 1.35;
-      color: #ffffff;
-      text-align: center;
-    }
+        .brand {
+            margin-bottom: 24px;
+            text-align: center;
 
-    .brand-wordmark {
-      margin: 14px 0 6px;
-      font-family: Montserrat, Arial, sans-serif;
-      font-weight: 700;
-      font-style: italic;
-      font-size: 29.3px;
-      color: #ff5757;
-      text-align: left;
-    }
+            font-family: Montserrat, Arial, sans-serif;
+            font-size: 32px;
+            font-weight: bold;
+        }
 
-    .brand-wordmark .mid {
-      color: #ffbd59;
-    }
+        .download-list {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
 
-    .card-footer {
-      margin-top: 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      flex-wrap: wrap;
-    }
+        .download-card {
+            width: 100%;
+            max-width: 710px;
+            min-height: 360px;
+            padding: 24px 32px;
 
-    .meta-block {
-      font-family: Consolas, "Courier New", monospace;
-      color: #ffffff;
-      text-align: center;
-      min-width: 180px;
-    }
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
 
-    .meta-size {
-      display: block;
-      font-size: 17.3px;
-      line-height: 1.3;
-    }
+            background: rgba(255, 255, 255, 0.92);
+            border-radius: 12px;
+        }
 
-    .meta-label {
-      display: block;
-      font-size: 13.3px;
-      line-height: 1.4;
-    }
+        .download-card h1 {
+            margin: 0 0 12px;
 
-    .download-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 100%;
-      max-width: 545px;
-      height: 50px;
-      background-color: #00bf63;
-      color: #ffffff;
-      text-decoration: none;
-      font-family: Arial, sans-serif;
-      font-weight: 700;
-      font-size: 18.7px;
-      border-radius: 4px;
-    }
+            font-family: Montserrat, Arial, sans-serif;
+            font-size: 30px;
+        }
 
-    .download-btn:hover {
-      filter: brightness(1.06);
-    }
+        .description {
+            margin: 0;
+            line-height: 1.5;
+        }
 
-    @media (max-width: 640px) {
-      .card-footer {
-        flex-direction: column;
-      }
-      .download-btn {
-        max-width: 100%;
-      }
-    }
-  </style>
+        .metadata {
+            margin-top: 24px;
+
+            font-family: Consolas, monospace;
+            font-size: 14px;
+        }
+
+        .download-link {
+            margin-top: 12px;
+
+            display: inline-block;
+            padding: 12px 24px;
+
+            background: #28a745;
+            color: white;
+            text-decoration: none;
+            text-align: center;
+
+            border-radius: 6px;
+            font-weight: bold;
+        }
+
+        .download-link:hover {
+            background: #218838;
+        }
+
+        @media (max-width: 600px) {
+            .download-card {
+                padding: 20px;
+            }
+
+            .download-card h1 {
+                font-size: 25px;
+            }
+        }
+    </style>
 </head>
+
 <body>
-  <main class="page">
-    <section class="card">
-      <div>
-        <h1 class="card-title">Source Code</h1>
-        <p class="card-body">Contains the C# and XAML and .manifest souce code files. Please do not copy!</p>
-        <div class="brand-wordmark">Rapid<span class="mid">Burn</span>er</div>
-      </div>
+    <main class="container">
 
-      <div class="card-footer">
-        <div class="meta-block">
-          <span class="meta-size">31 MB Win 10</span>
-          <span class="meta-label">GitHub Download Link</span>
-        </div>
-        <a class="download-btn" href="https://github.com/adithyaneels5-sudo/RapidBurner/releases/download/Tool/publish.zip">Download</a>
-      </div>
-    </section>
+        <div class="brand">RapidBurner</div>
 
-    <section class="card">
-      <div>
-        <h2 class="card-title">.zip</h2>
-        <p class="card-body">Contains .dll files and .manifest files and setup.exe.</p>
-      </div>
+        <section class="download-list">
 
-      <div class="card-footer">
-        <div class="meta-block">
-          <span class="meta-size">31 MB Win 10</span>
-          <span class="meta-label">GitHub Download Link</span>
-        </div>
-        <a class="download-btn" href="https://github.com/adithyaneels5-sudo/RapidBurner/releases/download/Tool/publish.zip">Download</a>
-      </div>
-    </section>
-  </main>
+            <!-- Source code download -->
+            <article class="download-card">
+                <div>
+                    <h1>Source Code</h1>
+
+                    <p class="description">
+                        Contains the C# and XAML and .manifest source code files.
+                        Please do not copy!
+                    </p>
+
+                    <p class="metadata">
+                        31 MB | Win 10<br>
+                        GitHub Download Link
+                    </p>
+                </div>
+
+                <a
+                    class="download-link"
+                    href="https://github.com/adithyaneels5-sudo/RapidBurner/releases/latest/download/publish.zip"
+                >
+                    Download
+                </a>
+            </article>
+
+            <!-- ZIP download -->
+            <article class="download-card">
+                <div>
+                    <h1>.zip</h1>
+
+                    <p class="description">
+                        Contains .dll files and .manifest files and setup.exe.
+                    </p>
+
+                    <p class="metadata">
+                        31 MB | Win 10<br>
+                        GitHub Download Link
+                    </p>
+                </div>
+
+                <a
+                    class="download-link"
+                    href="https://github.com/adithyaneels5-sudo/RapidBurner/releases/latest/download/publish.zip"
+                >
+                    Download
+                </a>
+            </article>
+
+        </section>
+    </main>
 </body>
 </html>

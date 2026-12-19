@@ -17,23 +17,28 @@ GitHub repository: Go to https://github.com/InfiniBurnerProductions/RapidBurner/
 How to use: First, extract publish.zip in any folder. Then, run setup.exe as admin.
 
 ### Update plans:
+
 **First Stable Release (V1)**:
  Add:
  UEFI support
  DD mode
  ISO extraction mode
+ 
 **V2**:
  Add: 
  Working update detection for the installer
 **V3**
+
 Add:
 Automatic disk label creation for grub.cfg scripts that "search --no-floppy --fs-uuid --set=root 1234-ABCD-5678-EFGH" so that GRUB can mount correctly and boot     without flashing back to the BIOS/Boot Menu
 **V3.5 (Pre-Release)**:
+
 Please report bugs in the "[Issues](https://github.com/InfiniBurnerProductions/RapidBurner/issues)." tab.
 Add:
 (BETA): MBR/Legacy BIOS support
 *WARNING: MAY NOT WORK CORRECTLY*
 **V4 (Final Release?)**:
+
 Make V3.5 final, or correct V3.5 if any errors or bugs are in it. 
 
 

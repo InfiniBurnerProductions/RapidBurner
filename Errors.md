@@ -13,5 +13,7 @@ Make sure the ISO file and its containing folder are not marked as read-only. Cl
 **The requested operation requires elevation**
 
 Run RapidBurner as administrator.
+<br clear="left" />
 
+If there are any errors that come up and are not listed in this markdown file, please report them in the [issues tab](https://github.com/InfiniBurnerProductions/RapidBurner/issues).
 <br clear="left" />

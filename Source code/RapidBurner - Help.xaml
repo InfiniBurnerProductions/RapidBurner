@@ -1,0 +1,72 @@
+﻿<Window x:Class="InFinityRAPIDBURNER.Window1"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:InFinityRAPIDBURNER"
+        mc:Ignorable="d"
+        Title="Window1 - Extraction Mode" Height="450" Width="284">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="Help" FontWeight="Bold" Margin="0,0,0,8"/>
+
+        <TextBox
+                 Grid.RowSpan="5"
+                 Margin="0,16,0,0"
+                 TextWrapping="Wrap"
+                 IsReadOnly="True"
+                 Height="155"
+                 VerticalAlignment="Top"
+                 TextChanged="TextBox_TextChanged"
+                 Text="If the raw burning method isn't working, try the extracting method by clicking the start button."/>
+
+        <Grid Grid.Row="5" VerticalAlignment="Bottom" Margin="0,0,0,12">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="6"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+
+            <TextBlock x:Name="StatusasdText"
+                       Grid.Row="0"
+                       Grid.Column="0"
+                       Text="Ready"
+                       TextTrimming="CharacterEllipsis"/>
+
+            <TextBlock x:Name="ProgressPasdercentText"
+                       Grid.Row="0"
+                       Grid.Column="1"
+                       Text="0%"
+                       FontWeight="Bold"
+                       Margin="8,0,0,0"/>
+
+            <ProgressBar x:Name="BurnProgressasdBar"
+                         Grid.Row="2"
+                         Grid.ColumnSpan="2"
+                         Height="22"
+                         Minimum="0"
+                         Maximum="100"
+                         Value="0"/>
+        </Grid>
+
+        <Button x:Name="sasd"
+                Grid.Row="6"
+                Content="START"
+                Height="38"
+                Style="{StaticResource Win7GreenButton}"
+                Click="StartButton_Click"/>
+    </Grid>
+</Window>

@@ -8,12 +8,14 @@ Make sure the ISO file and its containing folder are not marked as read-only. Cl
 
 <br clear="left" />
 
-<img align="left" width="271" height="137" alt="Elevation required error" src="https://github.com/user-attachments/assets/a1291f62-4eef-4f31-9ce1-c250944e4346" />
+<img align="left" width="180" alt="Elevation required error" src="https://github.com/user-attachments/assets/a1291f62-4eef-4f31-9ce1-c250944e4346" />
 
 **The requested operation requires elevation**
 
 Run RapidBurner as administrator.
+
 <br clear="left" />
 
-If there are any errors that come up and are not listed in this markdown file, please report them in the [issues tab](https://github.com/InfiniBurnerProductions/RapidBurner/issues).
-<br clear="left" />
+---
+
+If you encounter an error that isn't listed here, please report it on the [Issues page](https://github.com/InfiniBurnerProductions/RapidBurner/issues).

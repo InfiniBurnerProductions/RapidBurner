@@ -18,7 +18,7 @@ YOU HAVE BEEN WARNED.**
 ## How to download:
 You can either do it from the GitHub site or the GitHub repository:
 * **GitHub site:** Go to [here](https://infiniburnerproductions.github.io/RapidBurner/) then click download.
-* **GitHub repository:** Go to [here](https://github.com/InfiniBurnerProductions/) then click **Releases**, then **Assets**, then **publish.zip**.
+* **GitHub repository:** Go to [here](https://github.com/InfiniBurnerProductions/RapidBurner) then click **Releases**, then **Assets**, then **publish.zip**.
 
 **How to use:** First, extract `publish.zip` in any folder. Then, run `setup.exe` as admin.
 ##

@@ -28,20 +28,20 @@ You can either do it from the GitHub site or the GitHub repository:
 * Add: DD mode
 * Add: ISO extraction mode
 ##
-### **V2:**
+### **V1.2-stable:**
 * Add: Working update detection for the installer
 ##
-### **V3:**
+### **V2:**
 * Add: Automatic disk label creation for `grub.cfg` scripts that use `search --no-floppy --fs-uuid --set=root 1234-ABCD-5678-EFGH` so that GRUB can mount correctly and boot without flashing back to the BIOS/Boot Menu
 ##
-### **V3.5 (Pre-Release):**
+### **V3-alpha:**
 * Please report bugs in the "[Issues](https://github.com)" tab.
 * Add: (BETA) MBR/Legacy BIOS support (*WARNING: MAY NOT WORK CORRECTLY*)
 ##
-### **V4:**
+### **V3-stable:**
 * Make V3.5 final, or correct V3.5 if any errors or bugs are in it.
 ##
-### **V4.5 (Pre-Release):**
+### **V3.4-alpha:**
 * Add: Helper boot partition when inputted ISO has a file bigger than 4GB and needs to be formatted as NTFS (the helper partition will help booting an NTFS partition on the selected disk)
 ##
 ### **V5 (Final Release?):**
